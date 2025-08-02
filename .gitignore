@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ChromaDB persistent storage
+chroma_db/
+
+# PDF files (optional, uncomment if needed)
+# files/*.pdf
+
+# Streamlit logs
+streamlit.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
